@@ -1,4 +1,4 @@
-# Contributors
+
 
 | Name          | GitHub Username | Role/Focus Area        |
 |---------------|-----------------|------------------------|

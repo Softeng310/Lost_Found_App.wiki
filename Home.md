@@ -9,7 +9,7 @@ This wiki contains:
 - [Project Vision](./Project-Vision)
 - [Mistake Log](./Mistake-Log)
 
-## 📌 About the Project
+##  About the Project
 Lost No More provides a **centralised, real-time system** for reporting, searching, and retrieving lost items on campus. Features include:
 - Item reporting with images and descriptions
 - Search & filtering by category, date, and location
@@ -18,8 +18,8 @@ Lost No More provides a **centralised, real-time system** for reporting, searchi
 - Location tagging on a campus map
 - Admin moderation to ensure content authenticity
 
-## 🔗 Repository
+##  Repository
 [GitHub Repo](https://github.com/Softeng310/Lost_Found_App)
 
-## 📄 License
+##  License
 This project is open source under the MIT License.

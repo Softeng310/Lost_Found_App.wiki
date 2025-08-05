@@ -47,9 +47,6 @@
 
 -Set up the GitHub issues
 
--Created the GitHub repository link
-
--Set up the GitHub issues
 
 ### Code Reviews
 -

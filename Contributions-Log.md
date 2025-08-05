@@ -22,7 +22,7 @@
 ## [Nadia Askari](https://github.com/nask472)
 ### Contribute Code & Documentation
 - Wrote project description for project proposal
-- Set up wiki for project
+- [Set up wiki for project](https://github.com/Softeng310/Lost_Found_App/wiki)
 
 ### Code Reviews
 - *(None yet)*
@@ -38,8 +38,8 @@
 ## [Jerry Kim](https://github.com/pkim777)
 ### Contribute Code & Documentation
 - Finalised tech stack for project
-- Created the GitHub repository link
-- Set up the GitHub issues
+- [Created the GitHub repository link](https://github.com/Softeng310/Lost_Found_App)
+- [Set up the GitHub issues](https://github.com/Softeng310/Lost_Found_App/issues)
 
 ### Code Reviews
 - *(None yet)*

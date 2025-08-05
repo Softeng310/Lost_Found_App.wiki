@@ -1,4 +1,3 @@
-# Meeting Minutes
 
 ## Meeting – 28/07/2025 12-1pm
 **Attendees:** All team members  

@@ -45,7 +45,21 @@
 - *(None yet)*
 
 ### Creating a New Issue
-- *(None yet)*
+- [Created issue #1](https://github.com/Softeng310/Lost_Found_App/issues/1)
+- [Created issue #2](https://github.com/Softeng310/Lost_Found_App/issues/2)
+- [Created issue #3](https://github.com/Softeng310/Lost_Found_App/issues/3)
+- [Created issue #4](https://github.com/Softeng310/Lost_Found_App/issues/4)
+- [Created issue #5](https://github.com/Softeng310/Lost_Found_App/issues/5)
+- [Created issue #6](https://github.com/Softeng310/Lost_Found_App/issues/6)
+- [Created issue #7](https://github.com/Softeng310/Lost_Found_App/issues/7)
+- [Created issue #8](https://github.com/Softeng310/Lost_Found_App/issues/8)
+- [Created issue #9](https://github.com/Softeng310/Lost_Found_App/issues/9)
+- [Created issue #10](https://github.com/Softeng310/Lost_Found_App/issues/10)
+- [Created issue #11](https://github.com/Softeng310/Lost_Found_App/issues/11)
+- [Created issue #12](https://github.com/Softeng310/Lost_Found_App/issues/12)
+- [Created issue #13](https://github.com/Softeng310/Lost_Found_App/issues/13)
+- [Created issue #14](https://github.com/Softeng310/Lost_Found_App/issues/14)
+- [Created issue #15](https://github.com/Softeng310/Lost_Found_App/issues/15)
 
 ### Approving an Issue
 - *(None yet)*

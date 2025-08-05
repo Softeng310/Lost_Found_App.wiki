@@ -1,4 +1,3 @@
-# Contributions Log
 
 ## Manan Patel
 - 

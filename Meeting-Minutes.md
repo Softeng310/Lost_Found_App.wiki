@@ -24,5 +24,11 @@
 - Delegated tasks for setting up project such as creating readme, license, code of conduct, setup wiki,etc
 - Discussed PR workflow & code review expectations
 
+## Meeting – 07/08/2025
+**Attendees:** Nadia, Soham, Rudra, Liam, Jerry
+**Absent:** Manan (In wellingtom
+**Main points:**
+- Reviewing each others code set up
+- Delegating issues to each person
 
 

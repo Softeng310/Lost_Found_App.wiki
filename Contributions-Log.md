@@ -23,15 +23,18 @@
 ### Contribute Code & Documentation
 - Wrote project description for project proposal
 - [Set up wiki for project](https://github.com/Softeng310/Lost_Found_App/wiki)
+- [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
 
 ### Code Reviews
-- *(None yet)*
+- [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
+- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
 
 ### Creating a New Issue
 - *(None yet)*
 
 ### Approving an Issue
-- *(None yet)*
+- [Approved PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
+- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
 
 ---
 

@@ -7,17 +7,20 @@
 - Wrote project description for project proposal
 - Wrote the `README.md` file
 - Created project license
-- [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/49)
+- [Completed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
 
 ### Code Reviews
 - [Reviewed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
+- [Reviewed PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
+- [Reviewed PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
 
 ### Creating a New Issue
 - *(None yet)*
 
 ### Approving an Issue
 - [Approved PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
-
+- [Approved PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
+- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
 ---
 
 ## [Nadia Askari](https://github.com/nask472)

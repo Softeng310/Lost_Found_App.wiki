@@ -8,6 +8,7 @@
 - Wrote the `README.md` file
 - Created project license
 - [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/49)
+- [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/36)
 
 ### Code Reviews
 - *(None yet)*

@@ -86,15 +86,22 @@
 ### Contribute Code & Documentation
 - Wrote "Key Software Functionalities" section of proposal
 - Set up repository project structure and package manager
+- Set up the Firestore database with multiple collections needed for the project
+- Documented the database schema
+- Set up Cloudinary database for storing images and returning public ID to be stored on Firestore
 
 ### Code Reviews
-- *(None yet)*
+- Feature/item-reporting to address issue #50
+- Add Search Functionality and Closes #45
+- Created parent layout with nav bar and footer #51
 
 ### Creating a New Issue
-- *(None yet)*
+- Boilerplate code for frontend and backend #28
 
 ### Approving an Issue
-- *(None yet)*
+- Feature/item-reporting to address issue #50
+- Add Search Functionality and Closes #45
+- Created parent layout with nav bar and footer #51
 
 ---
 
@@ -105,10 +112,9 @@
 - Created pull request template
 
 ### Code Reviews
-- *(None yet)*
+
 
 ### Creating a New Issue
 - *(None yet)*
 
 ### Approving an Issue
-- *(None yet)*

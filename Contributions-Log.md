@@ -38,11 +38,14 @@
 
 ---
 
+
 ## [Jerry Kim](https://github.com/pkim777)
 ### Contribute Code & Documentation
 - Finalised tech stack for project
 - [Created the GitHub repository link](https://github.com/Softeng310/Lost_Found_App)
 - [Set up the GitHub issues](https://github.com/Softeng310/Lost_Found_App/issues)
+- [Completed PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
+- [Completed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
 
 ### Code Reviews
 - *(None yet)*
@@ -63,10 +66,6 @@
 - [Created issue #13](https://github.com/Softeng310/Lost_Found_App/issues/13)
 - [Created issue #14](https://github.com/Softeng310/Lost_Found_App/issues/14)
 - [Created issue #15](https://github.com/Softeng310/Lost_Found_App/issues/15)
-
-### Approving an Issue
-- *(None yet)*
-
 ---
 
 ## [Rudra Patel](https://github.com/rpat943)

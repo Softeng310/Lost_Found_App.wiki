@@ -7,6 +7,7 @@
 - Wrote project description for project proposal
 - Wrote the `README.md` file
 - Created project license
+- [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/49)
 
 ### Code Reviews
 - *(None yet)*

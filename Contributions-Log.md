@@ -117,9 +117,12 @@
 - Created parent layout for all web pages to include footer/navbar
 
 ### Code Reviews
-
+[Reviewed PR #26](https://github.com/Softeng310/Lost_Found_App/pull/26)
+[Approved PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
+[Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
+[Approved PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
 
 ### Creating a New Issue
-- *(None yet)*
+- [Created PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
 
 ### Approving an Issue

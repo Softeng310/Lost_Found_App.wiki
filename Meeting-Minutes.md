@@ -24,11 +24,32 @@
 - Delegated tasks for setting up project such as creating readme, license, code of conduct, setup wiki,etc
 - Discussed PR workflow & code review expectations
 
+---
+
 ## Meeting – 07/08/2025
 **Attendees:** Nadia, Soham, Rudra, Liam, Jerry
 **Absent:** Manan (In wellingtom
 **Main points:**
 - Reviewing each others code set up
 - Delegating issues to each person
+
+---
+
+## Meeting – 15/08/2025
+**Attendees:** Nadia, Soham, Rudra, Liam, Jerry, Manan
+**Main points:**
+- Team met to check in on current progress and clarify tasks.
+- Discussed individual contributions and next steps for the project.
+- Identified any blockers and assigned action points for the coming week.
+
+---
+
+## Meeting – 19/08/2025
+**Attendees:** Soham, Liam, Rudra, Jerry
+**Main points:**
+- Working on Profile Page for website
+- Worked together on adding sign up and login functionality
+- Made sure the items feed was dynamically fetching items from the database and updating the feed
+
 
 

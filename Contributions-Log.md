@@ -113,6 +113,8 @@
 - Wrote "Key Software Functionalities" section of proposal
 - Created issue template
 - Created pull request template
+- Created Nav bar and page footer
+- Created parent layout for all web pages to include footer/navbar
 
 ### Code Reviews
 

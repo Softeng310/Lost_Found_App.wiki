@@ -10,13 +10,13 @@
 - [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/49)
 
 ### Code Reviews
-- *(None yet)*
+- [Reviewed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
 
 ### Creating a New Issue
 - *(None yet)*
 
 ### Approving an Issue
-- *(None yet)*
+- [Approved PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
 
 ---
 

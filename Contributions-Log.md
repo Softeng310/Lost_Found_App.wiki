@@ -78,8 +78,8 @@
 - *(None yet)*
 
 ### Creating a New Issue
-- [Created issue #1](https://github.com/Softeng310/Lost_Found_App/issues/22)
-- [Created issue #1](https://github.com/Softeng310/Lost_Found_App/issues/17)
+- [Created issue #22](https://github.com/Softeng310/Lost_Found_App/issues/22)
+- [Created issue #17](https://github.com/Softeng310/Lost_Found_App/issues/17)
 
 ### Approving an Issue
 - *(None yet)*

@@ -52,7 +52,7 @@
 - Made sure the items feed was dynamically fetching items from the database and updating the feed
 
 ## Meeting – 21/08/2025
-**Attendees:** Soham, Liam, Rudra, Jerry, Nadia, Manan
+**Attendees:** Soham, Liam, Rudra, Jerry, Nadia, Manan       
 **Main points:**
 - Working together to test approve last few PR's 
 - Discussed how we would improve the project documentation

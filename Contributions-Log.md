@@ -31,14 +31,15 @@
 
 ### Code Reviews
 - [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
-- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-
+- [Reviewed PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
+- [Reviewed PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
 ### Creating a New Issue
 - *(None yet)*
 
 ### Approving an Issue
 - [Approved PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
 - [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
+- [Approved PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
 
 ---
 

@@ -62,11 +62,21 @@
 - Finalised tech stack for project
 - [Created the GitHub repository link](https://github.com/Softeng310/Lost_Found_App)
 - [Set up the GitHub issues](https://github.com/Softeng310/Lost_Found_App/issues)
-- [Completed PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
+- [Completed PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
 - [Completed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
+- [Completed PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
+- [Completed PR #54](https://github.com/Softeng310/Lost_Found_App/pull/54)
+- [Completed PR #59](https://github.com/Softeng310/Lost_Found_App/pull/59)
 
 ### Code Reviews
-- *(None yet)*
+- [Reviewed PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
+- [Reviewed PR #29](https://github.com/Softeng310/Lost_Found_App/pull/29)
+- [Reviewed PR #30](https://github.com/Softeng310/Lost_Found_App/pull/30)
+- [Reviewed PR #31](https://github.com/Softeng310/Lost_Found_App/pull/31)
+- [Reviewed PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
+- [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
+- [Reviewed PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
+- [Reviewed PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
 
 ### Creating a New Issue
 - [Created issue #1](https://github.com/Softeng310/Lost_Found_App/issues/1)
@@ -84,6 +94,12 @@
 - [Created issue #13](https://github.com/Softeng310/Lost_Found_App/issues/13)
 - [Created issue #14](https://github.com/Softeng310/Lost_Found_App/issues/14)
 - [Created issue #15](https://github.com/Softeng310/Lost_Found_App/issues/15)
+- [Created issue #16](https://github.com/Softeng310/Lost_Found_App/issues/16)
+- [Created issue #32](https://github.com/Softeng310/Lost_Found_App/issues/32)
+- [Created issue #33](https://github.com/Softeng310/Lost_Found_App/issues/33)
+- [Created issue #34](https://github.com/Softeng310/Lost_Found_App/issues/34)
+- [Created issue #53](https://github.com/Softeng310/Lost_Found_App/issues/53)
+- [Created issue #58](https://github.com/Softeng310/Lost_Found_App/issues/58)
 ---
 
 ## [Rudra Patel](https://github.com/rpat943)

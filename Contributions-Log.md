@@ -16,6 +16,7 @@
 - [Reviewed PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
 - [Reviewed PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
 - [Reviewed PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
+- [Reviewed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
 
 ### Creating a New Issue
 - *(None yet)*
@@ -25,6 +26,7 @@
 - [Approved PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
 - [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
 - [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
+- [Approved PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
 
 ---
 

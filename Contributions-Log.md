@@ -102,6 +102,7 @@
 - Feature/item-reporting to address issue #50
 - Add Search Functionality and Closes #45
 - Created parent layout with nav bar and footer #51
+- Updated all packages to include license and updated the readme to contain all the relavant information #56
 
 ### Creating a New Issue
 - Boilerplate code for frontend and backend #28
@@ -110,6 +111,7 @@
 - Feature/item-reporting to address issue #50
 - Add Search Functionality and Closes #45
 - Created parent layout with nav bar and footer #51
+- Updated all packages to include license and updated the readme to contain all the relavant information #56
 
 ---
 

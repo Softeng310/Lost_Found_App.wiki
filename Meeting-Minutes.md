@@ -28,7 +28,7 @@
 
 ## Meeting – 07/08/2025
 **Attendees:** Nadia, Soham, Rudra, Liam, Jerry
-**Absent:** Manan (In wellingtom
+**Absent:** Manan (In wellington)
 **Main points:**
 - Reviewing each others code set up
 - Delegating issues to each person
@@ -45,7 +45,7 @@
 ---
 
 ## Meeting – 19/08/2025
-**Attendees:** Soham, Liam, Rudra, Jerry
+**Attendees:** Soham, Liam, Rudra,Jerry
 **Main points:**
 - Working on Profile Page for website
 - Worked together on adding sign up and login functionality

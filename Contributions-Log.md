@@ -77,6 +77,7 @@
 - [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
 - [Reviewed PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
 - [Reviewed PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
+- [Reviewed PR #60](https://github.com/Softeng310/Lost_Found_App/pull/60)
 
 ### Creating a New Issue
 - [Created issue #1](https://github.com/Softeng310/Lost_Found_App/issues/1)
@@ -100,6 +101,7 @@
 - [Created issue #34](https://github.com/Softeng310/Lost_Found_App/issues/34)
 - [Created issue #53](https://github.com/Softeng310/Lost_Found_App/issues/53)
 - [Created issue #58](https://github.com/Softeng310/Lost_Found_App/issues/58)
+- [Created issue #60](https://github.com/Softeng310/Lost_Found_App/issues/60)
 ---
 
 ## [Rudra Patel](https://github.com/rpat943)

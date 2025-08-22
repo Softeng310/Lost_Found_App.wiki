@@ -106,8 +106,9 @@
 ### Contribute Code & Documentation
 - Wrote the completed team agreement for the project
 - Completed the Code of Conduct and Contribution Guidelines
-- Implemented a create and login account functionality for users through firebase authentication
-- Frontend design and code for the profile and history page
+- [Completed PR #8](https://github.com/Softeng310/Lost_Found_App/pull/8)
+- [Completed PR #17](https://github.com/Softeng310/Lost_Found_App/pull/17)
+- [Completed PR #22](https://github.com/Softeng310/Lost_Found_App/pull/22)
 
 ### Code Reviews
 - [Reviewed PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)

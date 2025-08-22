@@ -106,16 +106,43 @@
 ### Contribute Code & Documentation
 - Wrote the completed team agreement for the project
 - Completed the Code of Conduct and Contribution Guidelines
+- Implemented a create and login account functionality for users through firebase authentication
+- Frontend design and code for the profile and history page
 
 ### Code Reviews
-- *(None yet)*
+- [Reviewed PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
+- [Reviewed PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
+- [Reviewed PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
+- [Reviewed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
+- [Reviewed PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
+- [Reviewed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
+- [Reviewed PR #54](https://github.com/Softeng310/Lost_Found_App/pull/54)
+
 
 ### Creating a New Issue
 - [Created issue #22](https://github.com/Softeng310/Lost_Found_App/issues/22)
 - [Created issue #17](https://github.com/Softeng310/Lost_Found_App/issues/17)
 
 ### Approving an Issue
-- *(None yet)*
+- [Approved PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
+- [Approved PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
+- [Approved PR #29](https://github.com/Softeng310/Lost_Found_App/pull/29)
+- [Approved PR #30](https://github.com/Softeng310/Lost_Found_App/pull/30)
+- [Approved PR #31](https://github.com/Softeng310/Lost_Found_App/pull/31)
+- [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
+- [Approved PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
+- [Approved PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
+- [Approved PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
+- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
+- [Approved PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
+- [Approved PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
+- [Approved PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
+- [Approved PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
+- [Approved PR #54](https://github.com/Softeng310/Lost_Found_App/pull/54)
+- [Approved PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
+- [Approved PR #57](https://github.com/Softeng310/Lost_Found_App/pull/57)
+- [Approved PR #59](https://github.com/Softeng310/Lost_Found_App/pull/59)
+
 
 ---
 

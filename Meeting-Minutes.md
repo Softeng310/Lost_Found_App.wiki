@@ -57,5 +57,14 @@
 - Discussed how we would improve the project documentation
 - Discussed our own contributions and updating the wiki
 
+## Meeting – 23/08/2025 6-7pm
+**Attendees:** All team members  
+**Main points:**
+- Discussed theme and format for presentation
+- Delegated tasks for presentation
 
+## Meeting – 25/08/2025 12-1pm
+**Attendees:** All team members  
+**Main points:**
+- Rehearsed presentation
 

@@ -1,85 +1,69 @@
-# Meeting Minutes - Assignment 2
-
-## Meeting - 18/09/2025 3:00-4:00pm
+## Meeting – 28/07/2025 12-1pm
 **Attendees:** All team members  
 **Main points:**
-- Received assignment for A2 - taking over Mathatro project from previous team
-- Reviewed the existing codebase and documentation from A1
-- Discussed initial impressions
-- Identified documentation gaps
-- Agreed to meet twice per week during A2 to ensure good coordination
-- Delegated initial tasks
+- Discusses project ideas for assignment 1
+- Decided on Lost and Found App for community/ University students
+- Delegated tasks for project proposal such as project description, key software functionalities, tech stack, link to repo, and Team Agreement
+ 
+---
 
----------
-
-## Meeting - 22/09/2025 2:00-3:00pm
+## Meeting – 31/07/2025 3-4pm
 **Attendees:** All team members  
 **Main points:**
-- Discussed challenges faced when setting up the project locally
-- Reviewed open issues from A1 team and prioritised work for A2
-- Discussed refactoring the codebase to improve maintainability
-- Created new issues for A2 features
-- Assigned initial work
+- Completed Project proposal
+- Finalised tech stack: ReactJS + Tailwind, Node.js + Express, PostgreSQL + PostGIS, AWS S3
+- Agreed on next meeting time - 05/08/2025 to discuss setting up project
+- Established Discord as main communication channel
 
----------
+---
 
-## Meeting - 25/09/2025 12:00-1:00pm
+## Meeting – 05/08/2025
 **Attendees:** All team members  
 **Main points:**
-- Progress update on refactoring work
-- Coordinated dependencies between issues
-- Discussed Firebase authentication implementation approach
+- Delegated tasks for setting up project such as creating readme, license, code of conduct, setup wiki,etc
+- Discussed PR workflow & code review expectations
 
----------
+---
 
-## Meeting - 29/09/2025 5:00-6:00pm
+## Meeting – 07/08/2025
 **Attendees:** All team members  
 **Main points:**
-- Presented progress on game functionality improvements
-- Discussed approach for objective handling feature
+- Reviewing each others code set up
+- Delegating issues to each person
 
----------
+---
 
-## Meeting - 2/10/2025 3:30-4:30pm
+## Meeting – 15/08/2025
 **Attendees:** All team members  
 **Main points:**
-- Test coverage improvements discussion
-- Progress update on Firebase authentication
-- Discussed timeline for remaining A2 work
+- Team met to check in on current progress and clarify tasks.
+- Discussed individual contributions and next steps for the project.
+- Identified any blockers and assigned action points for the coming week.
 
----------
+---
 
-## Meeting - 6/10/2025 1:00-2:00pm
+## Meeting – 19/08/2025
 **Attendees:** All team members  
 **Main points:**
-- Presented card functionality enhancements
-- Discussed need for authentication unit tests
-- UI/UX improvement discussed
+- Working on Profile Page for website
+- Worked together on adding sign up and login functionality
+- Made sure the items feed was dynamically fetching items from the database and updating the feed
 
----------
-
-## Meeting - 9/10/2025 4:00-5:00pm
+## Meeting – 21/08/2025
 **Attendees:** All team members  
 **Main points:**
-- Progress updates
-- Demo preparation discussion
+- Working together to test approve last few PR's 
+- Discussed how we would improve the project documentation
+- Discussed our own contributions and updating the wiki
 
----------
-
-## Meeting - 13/10/2025 2:00-3:00pm
+## Meeting – 23/08/2025 6-7pm
 **Attendees:** All team members  
 **Main points:**
-- Working on UI bug fixes
-- Documentation review
-- Demo preparation
-- Release planning
----------
+- Discussed theme and format for presentation
+- Delegated tasks for presentation
 
-## Meeting - 16/10/2025 10:00-11:00am
+## Meeting – 25/08/2025 12-1pm
 **Attendees:** All team members  
 **Main points:**
-- Final review before submission deadline
-- Final checklist review
-- Confirmed all team members completed minimum contribution requirements
+- Rehearsed presentation
 
----------

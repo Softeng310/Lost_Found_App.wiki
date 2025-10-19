@@ -1,5 +1,7 @@
 # Contributions Log – Lost No More
 
+--
+# A1
 ---
 
 ## [Manan Patel](https://github.com/mpat501)
@@ -197,3 +199,70 @@
 - [Approved PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
 - [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
 - [Approved PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
+
+---
+
+## [Daniel Kim](https://github.com/Dkim04)
+### Contribute Code & Documentation
+
+### Code Reviews
+
+### Creating a New Issue
+
+### Approving an Issue
+
+---
+
+## [Kieran McKenna](https://github.com/kmck133)
+### Contribute Code & Documentation
+
+### Code Reviews
+
+### Creating a New Issue
+
+### Approving an Issue
+
+---
+
+## [Meara Keelty](https://github.com/mkee115)
+### Contribute Code & Documentation
+
+### Code Reviews
+
+### Creating a New Issue
+
+### Approving an Issue
+
+---
+
+## [Minseo Kim](https://github.com/Minseo421)
+### Contribute Code & Documentation
+
+### Code Reviews
+
+### Creating a New Issue
+
+### Approving an Issue
+
+---
+
+## [Muhammad Mohamad Hanafiah](https://github.com/Embers2512)
+### Contribute Code & Documentation
+
+### Code Reviews
+
+### Creating a New Issue
+
+### Approving an Issue
+
+---
+
+## [Nathan Turley](https://github.com/ntur101)
+### Contribute Code & Documentation
+
+### Code Reviews
+
+### Creating a New Issue
+
+### Approving an Issue
+

@@ -221,11 +221,11 @@
 
 ## [Kieran McKenna](https://github.com/kmck133)
 ### Contribute Code & Documentation
-[View Poster's Profile - PR#95](https://github.com/Softeng310/Lost_Found_App/pull/95)
-[Item Card UI Update - PR#92](https://github.com/Softeng310/Lost_Found_App/pull/92)
-[Added profile picture to profile page - PR#91](https://github.com/Softeng310/Lost_Found_App/pull/91)
-[Feed Text Change - PR#88](https://github.com/Softeng310/Lost_Found_App/pull/88)
-[Notifications - PR#85](https://github.com/Softeng310/Lost_Found_App/pull/85)
+- [View Poster's Profile - PR#95](https://github.com/Softeng310/Lost_Found_App/pull/95)
+- [Item Card UI Update - PR#92](https://github.com/Softeng310/Lost_Found_App/pull/92)
+- [Added profile picture to profile page - PR#91](https://github.com/Softeng310/Lost_Found_App/pull/91)
+- [Feed Text Change - PR#88](https://github.com/Softeng310/Lost_Found_App/pull/88)
+- [Notifications - PR#85](https://github.com/Softeng310/Lost_Found_App/pull/85)
 
 ### Code Reviews
 
@@ -237,9 +237,9 @@
 
 ## [Meara Keelty](https://github.com/mkee115)
 ### Contribute Code & Documentation
-[Changed the footer file to now underline the words when hovering the - PR#105](https://github.com/Softeng310/Lost_Found_App/pull/105)
-[Removed all the logic for changing the tag to found - PR#84](https://github.com/Softeng310/Lost_Found_App/pull/84)
-[Messages - PR#75](https://github.com/Softeng310/Lost_Found_App/pull/75)
+- [Changed the footer file to now underline the words when hovering the - PR#105](https://github.com/Softeng310/Lost_Found_App/pull/105)
+- [Removed all the logic for changing the tag to found - PR#84](https://github.com/Softeng310/Lost_Found_App/pull/84)
+- [Messages - PR#75](https://github.com/Softeng310/Lost_Found_App/pull/75)
 
 ### Code Reviews
 
@@ -251,8 +251,8 @@
 
 ## [Minseo Kim](https://github.com/Minseo421)
 ### Contribute Code & Documentation
-[Bad text contrast on home page of the buttons are now fixed - PR#99](https://github.com/Softeng310/Lost_Found_App/pull/99)
-[Feature/profile and history - PR#74](https://github.com/Softeng310/Lost_Found_App/pull/74)
+- [Bad text contrast on home page of the buttons are now fixed - PR#99](https://github.com/Softeng310/Lost_Found_App/pull/99)
+- [Feature/profile and history - PR#74](https://github.com/Softeng310/Lost_Found_App/pull/74)
 
 ### Code Reviews
 
@@ -264,9 +264,9 @@
 
 ## [Muhammad Mohamad Hanafiah](https://github.com/Embers2512)
 ### Contribute Code & Documentation
-[Updated the footer - PR#93](https://github.com/Softeng310/Lost_Found_App/pull/93)
-[Profile picture image file upload - PR#89](https://github.com/Softeng310/Lost_Found_App/pull/89)
-[Added other.yml file and fixed bug.yml file under .github folder - PR#73](https://github.com/Softeng310/Lost_Found_App/pull/73)
+- [Updated the footer - PR#93](https://github.com/Softeng310/Lost_Found_App/pull/93)
+- [Profile picture image file upload - PR#89](https://github.com/Softeng310/Lost_Found_App/pull/89)
+- [Added other.yml file and fixed bug.yml file under .github folder - PR#73](https://github.com/Softeng310/Lost_Found_App/pull/73)
 
 ### Code Reviews
 
@@ -278,10 +278,10 @@
 
 ## [Nathan Turley](https://github.com/ntur101)
 ### Contribute Code & Documentation
-[did some code refactoring for inconsistent data handling - PR#103](https://github.com/Softeng310/Lost_Found_App/pull/103)
-[added margins to certain pages to make the look consistent across the... - PR#96](https://github.com/Softeng310/Lost_Found_App/pull/96)
-[added in  brand new shiny claims system and removed remnants of the old one - PR#87](https://github.com/Softeng310/Lost_Found_App/pull/87)
-[Added Announcements/Community Notices - PR#69](https://github.com/Softeng310/Lost_Found_App/pull/69)
+- [did some code refactoring for inconsistent data handling - PR#103](https://github.com/Softeng310/Lost_Found_App/pull/103)
+- [added margins to certain pages to make the look consistent across the... - PR#96](https://github.com/Softeng310/Lost_Found_App/pull/96)
+- [added in  brand new shiny claims system and removed remnants of the old one - PR#87](https://github.com/Softeng310/Lost_Found_App/pull/87)
+- [Added Announcements/Community Notices - PR#69](https://github.com/Softeng310/Lost_Found_App/pull/69)
 
 ### Code Reviews
 

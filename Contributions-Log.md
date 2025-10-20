@@ -207,9 +207,9 @@
 
 ## [Daniel Kim](https://github.com/Dkim04)
 ### Contribute Code & Documentation
-[updated and added more information to readme - PR#101](https://github.com/Softeng310/Lost_Found_App/pull/101)
-[Fixed bug where some text was not visible due to color choice - PR#86](https://github.com/Softeng310/Lost_Found_App/pull/86)
-[Feature/location tagging - PR#83](https://github.com/Softeng310/Lost_Found_App/pull/83)
+- [updated and added more information to readme - PR#101](https://github.com/Softeng310/Lost_Found_App/pull/101)
+- [Fixed bug where some text was not visible due to color choice - PR#86](https://github.com/Softeng310/Lost_Found_App/pull/86)
+- [Feature/location tagging - PR#83](https://github.com/Softeng310/Lost_Found_App/pull/83)
 
 ### Code Reviews
 

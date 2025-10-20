@@ -9,9 +9,9 @@
 | Soham Kulkarni           | sohamkl         | Frontend/backend       |
 | Liam Byrne               | LiamSoftEng     | any                    |
 | Daniel Kim               | dkim04          | any                    |
-| Kieran McKenna           | kmck133         | any                    |
+| Kieran McKenna           | kmck133         | Frontend/backend       |
 | Meara Keelty             | mkee115         | any                    |
-| Minseo Kim               | Minseo421       | any                    |
-| Muhammad Mohamad Hanafiah| Embers2512      | any                    |
+| Minseo Kim               | Minseo421       | Frontend/backend       |
+| Muhammad Mohamad Hanafiah| Embers2512      | all                    |
 | Nathan Turley            | ntur101         | any                    |
 

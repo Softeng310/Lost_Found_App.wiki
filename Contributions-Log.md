@@ -212,6 +212,8 @@
 - [Feature/location tagging - PR#83](https://github.com/Softeng310/Lost_Found_App/pull/83)
 
 ### Code Reviews
+- [Reviewed PR #84](https://github.com/Softeng310/Lost_Found_App/pull/84)
+- [Reviewed PR #85](https://github.com/Softeng310/Lost_Found_App/pull/85)
 
 ### Creating a New Issue
 

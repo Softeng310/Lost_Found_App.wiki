@@ -216,6 +216,7 @@
 - [Reviewed PR #85](https://github.com/Softeng310/Lost_Found_App/pull/85)
 
 ### Creating a New Issue
+- [Created issue #100](https://github.com/Softeng310/Lost_Found_App/issues/100)
 
 ---
 
@@ -235,6 +236,8 @@
 - [Reviewed PR #93](https://github.com/Softeng310/Lost_Found_App/pull/93)
 
 ### Creating a New Issue
+- [Created issue #94](https://github.com/Softeng310/Lost_Found_App/issues/94)
+- [Created issue #90](https://github.com/Softeng310/Lost_Found_App/issues/90)
 
 ---
 
@@ -250,6 +253,7 @@
 - [Reviewed PR #101](https://github.com/Softeng310/Lost_Found_App/pull/101)
 
 ### Creating a New Issue
+- *None*
 
 ---
 
@@ -265,6 +269,7 @@
 - [Reviewed PR #96](https://github.com/Softeng310/Lost_Found_App/pull/96)
 
 ### Creating a New Issue
+- *None*
 
 ---
 
@@ -284,6 +289,10 @@
 - [Reviewed PR #105](https://github.com/Softeng310/Lost_Found_App/pull/105)
 
 ### Creating a New Issue
+- [Created issue #98](https://github.com/Softeng310/Lost_Found_App/issues/98)
+- [Created issue #72](https://github.com/Softeng310/Lost_Found_App/issues/72)
+- [Created issue #71](https://github.com/Softeng310/Lost_Found_App/issues/71)
+- [Created issue #70](https://github.com/Softeng310/Lost_Found_App/issues/70)
 
 ---
 
@@ -305,4 +314,12 @@
 - [Reviewed PR #101](https://github.com/Softeng310/Lost_Found_App/pull/101)
 
 ### Creating a New Issue
-
+- [Created issue #78](https://github.com/Softeng310/Lost_Found_App/issues/78)
+- [Created issue #102](https://github.com/Softeng310/Lost_Found_App/issues/102)
+- [Created issue #97](https://github.com/Softeng310/Lost_Found_App/issues/97)
+- [Created issue #82](https://github.com/Softeng310/Lost_Found_App/issues/82)
+- [Created issue #81](https://github.com/Softeng310/Lost_Found_App/issues/81)
+- [Created issue #80](https://github.com/Softeng310/Lost_Found_App/issues/80)
+- [Created issue #79](https://github.com/Softeng310/Lost_Found_App/issues/79)
+- [Created issue #77](https://github.com/Softeng310/Lost_Found_App/issues/77)
+- [Created issue #76](https://github.com/Softeng310/Lost_Found_App/issues/76)

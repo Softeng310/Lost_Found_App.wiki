@@ -224,8 +224,13 @@
 - [Added profile picture to profile page - PR#91](https://github.com/Softeng310/Lost_Found_App/pull/91)
 - [Feed Text Change - PR#88](https://github.com/Softeng310/Lost_Found_App/pull/88)
 - [Notifications - PR#85](https://github.com/Softeng310/Lost_Found_App/pull/85)
+- [Helped set up wiki for project](https://github.com/Softeng310/Lost_Found_App/wiki)
 
 ### Code Reviews
+- [Reviewed PR #86](https://github.com/Softeng310/Lost_Found_App/pull/86)
+- [Reviewed PR #87](https://github.com/Softeng310/Lost_Found_App/pull/87)
+- [Reviewed PR #89](https://github.com/Softeng310/Lost_Found_App/pull/89)
+- [Reviewed PR #93](https://github.com/Softeng310/Lost_Found_App/pull/93)
 
 ### Creating a New Issue
 
@@ -238,6 +243,9 @@
 - [Messages - PR#75](https://github.com/Softeng310/Lost_Found_App/pull/75)
 
 ### Code Reviews
+- [Reviewed PR #69](https://github.com/Softeng310/Lost_Found_App/pull/69)
+- [Reviewed PR #74](https://github.com/Softeng310/Lost_Found_App/pull/74)
+- [Reviewed PR #101](https://github.com/Softeng310/Lost_Found_App/pull/101)
 
 ### Creating a New Issue
 
@@ -249,6 +257,10 @@
 - [Feature/profile and history - PR#74](https://github.com/Softeng310/Lost_Found_App/pull/74)
 
 ### Code Reviews
+- [Reviewed PR #73](https://github.com/Softeng310/Lost_Found_App/pull/73)
+- [Reviewed PR #75](https://github.com/Softeng310/Lost_Found_App/pull/75)
+- [Reviewed PR #83](https://github.com/Softeng310/Lost_Found_App/pull/83)
+- [Reviewed PR #96](https://github.com/Softeng310/Lost_Found_App/pull/96)
 
 ### Creating a New Issue
 
@@ -259,8 +271,15 @@
 - [Updated the footer - PR#93](https://github.com/Softeng310/Lost_Found_App/pull/93)
 - [Profile picture image file upload - PR#89](https://github.com/Softeng310/Lost_Found_App/pull/89)
 - [Added other.yml file and fixed bug.yml file under .github folder - PR#73](https://github.com/Softeng310/Lost_Found_App/pull/73)
+- [Helped set up wiki for project](https://github.com/Softeng310/Lost_Found_App/wiki)
 
 ### Code Reviews
+- [Reviewed PR #69](https://github.com/Softeng310/Lost_Found_App/pull/69)
+- [Reviewed PR #75](https://github.com/Softeng310/Lost_Found_App/pull/75)
+- [Reviewed PR #83](https://github.com/Softeng310/Lost_Found_App/pull/83)
+- [Reviewed PR #88](https://github.com/Softeng310/Lost_Found_App/pull/88)
+- [Reviewed PR #103](https://github.com/Softeng310/Lost_Found_App/pull/103)
+- [Reviewed PR #105](https://github.com/Softeng310/Lost_Found_App/pull/105)
 
 ### Creating a New Issue
 
@@ -274,6 +293,14 @@
 - [Added Announcements/Community Notices - PR#69](https://github.com/Softeng310/Lost_Found_App/pull/69)
 
 ### Code Reviews
+- [Reviewed PR #73](https://github.com/Softeng310/Lost_Found_App/pull/73)
+- [Reviewed PR #74](https://github.com/Softeng310/Lost_Found_App/pull/74)
+- [Reviewed PR #83](https://github.com/Softeng310/Lost_Found_App/pull/83)
+- [Reviewed PR #91](https://github.com/Softeng310/Lost_Found_App/pull/91)
+- [Reviewed PR #92](https://github.com/Softeng310/Lost_Found_App/pull/92)
+- [Reviewed PR #95](https://github.com/Softeng310/Lost_Found_App/pull/95)
+- [Reviewed PR #99](https://github.com/Softeng310/Lost_Found_App/pull/99)
+- [Reviewed PR #101](https://github.com/Softeng310/Lost_Found_App/pull/101)
 
 ### Creating a New Issue
 

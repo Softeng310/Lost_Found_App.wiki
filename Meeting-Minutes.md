@@ -116,4 +116,3 @@
 - Rehearsed presentation
 - Made sure every criteria was covered
 - Finalised website details
-- 

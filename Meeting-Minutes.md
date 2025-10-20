@@ -71,3 +71,49 @@
 **Main points:**
 - Rehearsed presentation
 
+---
+
+# A2
+
+---
+
+## Meeting – 18/09/2025 12-1pm
+**Attendees:** All team members  
+**Main points:**
+- Setup new codebase on our machines
+- Discussed what issues to prioritise
+- Familiarised with tech stack
+
+## Meeting – 25/09/2025 12-1pm
+**Attendees:** All team members  
+**Main points:**
+- Assigned initial issues to do
+- Made more tasks
+- Identified standing bugs in the website
+
+## Meeting – 09/10/2025 9-10pm
+**Attendees:** All team members  
+**Main points:**
+- Status update on tasks
+- Decided what code to refactor
+
+## Meeting – 13/10/2025 10-11pm
+**Attendees:** All team members  
+**Main points:**
+- Double checked everybody has made enough contributions
+- Checked who was free to make more progress on optional features if they wanted
+
+## Meeting – 16/10/2025 10-11pm
+**Attendees:** All team members  
+**Main points:**
+- Went over what application features are required for final product
+- Briefly looked at necessary points for presentation + assigned speakers
+- Set final internal deadline
+
+## Meeting – 19/10/2025 9:30-11pm
+**Attendees:** All team members  
+**Main points:**
+- Rehearsed presentation
+- Made sure every criteria was covered
+- Finalised website details
+- 

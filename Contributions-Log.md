@@ -215,8 +215,6 @@
 
 ### Creating a New Issue
 
-### Approving an Issue
-
 ---
 
 ## [Kieran McKenna](https://github.com/kmck133)
@@ -231,8 +229,6 @@
 
 ### Creating a New Issue
 
-### Approving an Issue
-
 ---
 
 ## [Meara Keelty](https://github.com/mkee115)
@@ -245,8 +241,6 @@
 
 ### Creating a New Issue
 
-### Approving an Issue
-
 ---
 
 ## [Minseo Kim](https://github.com/Minseo421)
@@ -257,8 +251,6 @@
 ### Code Reviews
 
 ### Creating a New Issue
-
-### Approving an Issue
 
 ---
 
@@ -272,8 +264,6 @@
 
 ### Creating a New Issue
 
-### Approving an Issue
-
 ---
 
 ## [Nathan Turley](https://github.com/ntur101)
@@ -286,6 +276,4 @@
 ### Code Reviews
 
 ### Creating a New Issue
-
-### Approving an Issue
 

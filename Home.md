@@ -3,6 +3,7 @@
 Welcome to the official wiki for **Lost No More**, a lost & found community web platform for University of Auckland staff and students.
 
 This wiki contains:
+- [Code Refactor](./Code-Refactor)
 - [Contributors](./Contributors)
 - [Meeting Minutes](./Meeting-Minutes)
 - [Contributions Log](./Contributions-Log)

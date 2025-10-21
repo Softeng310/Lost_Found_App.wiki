@@ -21,7 +21,7 @@ Lost No More provides a **centralised, real-time system** for reporting, searchi
 
 ## Snyk Vulnerabilities
 <img width="944" height="202" alt="image" src="https://github.com/user-attachments/assets/21e0d4cb-6ac4-4138-be74-7296c61ad5e1" />
-![alt](url)
+
 
 ##  Repository
 [GitHub Repo](https://github.com/Softeng310/Lost_Found_App)
